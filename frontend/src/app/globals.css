@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    background-color: #1D232A;
+    color: #A5ADBB;
+    padding: 0 2px;
+}
+
+.MuiChartsLegend-root {
+    color: white;
+    background: red;
+}
